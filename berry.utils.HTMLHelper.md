@@ -10,7 +10,7 @@ $images = $htmlHelper->GetHTMLTags("img", $htmlString);
 print_r($images);
 ```
 
-The above code out put is:
+The above code output is:
 ```
 Array
 (
