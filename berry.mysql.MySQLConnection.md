@@ -12,7 +12,7 @@ The following example creates a MySQLCommand and a MySQLConnection. The MySQLCon
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
 // Establish a connection with MySQL server
-$connection = new MySQLConnection('localhost', "database_name", "username", "password", 'utf8');
+$connection = new MySQLConnection('localhost', "database_name", "username", "password", "utf8");
 
 $query = "UPDATE students SET Grade=9 WHERE ID=4";
 $command = new MySQLCommand($connection,$query);
