@@ -1,4 +1,8 @@
-Berry's MySQLConnection is the 
+## Definition
+MySQLConnection class represents a connection to a MySQL Server database. 
+```php
+ public function __construct($serverIP, $database, $user, $password, $charset = "")
+```
 
 ## MySQLConnection Class Methods
 | Method | Description | 
