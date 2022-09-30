@@ -20,3 +20,8 @@ $command->ExecuteQuery();
 
 $connection->Close();
 ```
+
+## Constructors
+| Constructor | Description | 
+| ------------- | ------------- |
+| MySQLConnection($serverIP, $database, $user, $password, $charset = "") |Initializes a new instance of the MySQLConnection |
