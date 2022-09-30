@@ -16,7 +16,9 @@ $connection = new MySQLConnection('localhost', "database_name", "username", "pas
 
 $query = "UPDATE students SET Grade=9 WHERE ID=4";
 $command = new MySQLCommand($connection,$query);
-$command->ExecuteQuery();
+$affectedRows = $command->ExecuteQuery(); // Execute query and keep number of affected rows
+
+print "Affected rows: " . $affectedRows;
 
 $connection->Close();
 ```
