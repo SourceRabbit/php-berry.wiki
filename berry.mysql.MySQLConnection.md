@@ -7,7 +7,9 @@ MySQLConnection class represents a connection to a MySQL Server database.
 ## Examples
 
 ### Establish a MySQL Connection
-The following example establishes a new connection with the MySQL server, execute a simple query and then closes.
+
+The following example creates a MySQLCommand and a MySQLConnection. The MySQLConnection is opened and set as the Connection for the MySQLCommand. The example then calls ExecuteQuery. To accomplish this, the ExecuteQuery is passed a MySQLConnection and a query string that is a Transact-SQL UPDATE  statement. The connection is closed using the $connection->Close();
+
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
