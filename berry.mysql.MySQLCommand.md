@@ -6,7 +6,7 @@ public function __construct(MySQLConnection $mySQLConnection, String $query = ""
 
 ## Examples
 
-The following example creates a [MySQLConnection](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLConnection), a [MySQLCommand](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLCommand), and a MySQLReader. The example reads through the data, printing it to the HTML output. Finally, the example closes the MySQLReader and then the MySQLConnection as it exits.
+The following example creates a [MySQLConnection](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLConnection), a [MySQLCommand](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLCommand), and a [MySQLDataReader](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLDataReader). The example reads through the data, printing it to the HTML output. Finally, the example closes the MySQLReader and then the MySQLConnection as it exits.
 
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
