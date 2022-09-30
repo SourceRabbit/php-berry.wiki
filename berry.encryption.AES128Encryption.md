@@ -1,5 +1,6 @@
-berry.encryptionAES128Encryption
+The AES128Encryption class provides methods to encrypt and decrypt Stings using the famous AES 128bit encyption algorithm.
 
+## Example
 
 ```php
 require_once(__DIR__ . "/berry/encryption.php"); // Include berry encryption package
