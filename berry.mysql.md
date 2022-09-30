@@ -24,3 +24,26 @@ echo 'New employee inserted. Record ID is ' . $recordID . '<br>';
 
 $connection->Close();
 ```
+
+### Read Data Example
+```php
+require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
+
+// Establish a connection with MySQL server
+$connection = new MySQLConnection('localhost', "database_name", "username", "password", "utf8");
+
+$sql = "SELECT `ID`,`FirstName`,`LastName`,`Salary` FROM `Employees` WHERE `Saralary`> ?";
+$command = new MySQLCommand($connection, $sql);
+$command->Parameters->setDouble(1, 1000);
+$reader = $command->ExecuteReader();
+while ($reader->Read())
+{
+    $employeeID = $reader->getValue(0);
+    $firstName = $reader->getValue(1);
+    $lastName = $reader->getValue(2);
+    $salary = $reader->getValue(3);
+
+    echo $firstName . " " . $lastName . " salary is " . $salary;
+}
+$reader->Close();
+```
