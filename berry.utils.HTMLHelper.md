@@ -1,11 +1,11 @@
 ```php
 require_once(__DIR__ . "/berry/utils.php"); // Include berry utils package
 
-$htmlStringWithImages = '<span>Hello this is an image <img src="myImage1.png" alt="Image"> and here is an other one <img src="myImage2.png" alt="An other one..."></span>';
+$htmlString = '<span>Hello this is an image <img src="myImage1.png" alt="Image"> and here is an other one <img src="myImage2.png" alt="An other one..."></span>';
 $htmlHelper = new HTMLHelper();
 
 // Get all <img> tags from $htmlStringWithImages string 
-$images = $htmlHelper->GetHTMLTags("img", $htmlStringWithImages);
+$images = $htmlHelper->GetHTMLTags("img", $htmlString);
 
 print_r($images);
 ```
