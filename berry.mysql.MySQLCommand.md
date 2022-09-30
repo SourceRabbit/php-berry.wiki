@@ -7,3 +7,24 @@ public function __construct(MySQLConnection $mySQLConnection, String $query = ""
 ## Examples
 
 The following example creates a MySQLConnection, a MySQLCommand, and a MySQLReader. The example reads through the data, printing it to the HTML output. Finally, the example closes the MySQLReader and then the MySQLConnection as it exits.
+
+```
+
+$sql = "SELECT ID, FirstName, LastName, Grade FROM students WHERE Grade > ?";
+
+$command = new MySQLCommand($connection, $sql);
+$command->Parameters->setDouble(1, 5.5);
+$reader = $command->ExecuteReader();
+while ($reader->Read())
+{
+    $studentID = $reader->getValue(0);
+    $firstName = $reader->getValue(1);
+    $lastName = $reader->getValue(2);
+    $grade = $reader->getValue(3);
+
+    echo $firstName . " " . $lastName . " grade is " . $grade;
+}
+$reader->Close();
+
+$connection->Close()
+```
