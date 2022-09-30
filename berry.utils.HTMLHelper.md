@@ -4,7 +4,7 @@ require_once(__DIR__ . "/berry/utils.php"); // Include berry utils package
 $htmlString = '<span>Hello this is an image <img src="myImage1.png" alt="Image"> and here is an other one <img src="myImage2.png" alt="An other one..."></span>';
 $htmlHelper = new HTMLHelper();
 
-// Get all <img> tags from $htmlStringWithImages string 
+// Get all <img> tags from $htmlString 
 $images = $htmlHelper->GetHTMLTags("img", $htmlString);
 
 print_r($images);
