@@ -4,6 +4,7 @@ The **berry.mysql** package includes all necessary tools to read, write and upda
 
 ## Fast MySQL Example
 
+### Insert Data Example
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
