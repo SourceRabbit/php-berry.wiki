@@ -1,3 +1,4 @@
+CrawlerDetector class implements methods to detect crawlers and bots visiting the website.
 
 ### Example
 The following example initializes a CrawlerDetector object and checks if the current client visiting the website is a crawler.
