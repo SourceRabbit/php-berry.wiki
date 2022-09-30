@@ -25,6 +25,15 @@ Array
 )
 ```
 
+## HTMLHelper.URLFriendly
+Converts a string to a URL friendy format
+
+```php
+require_once(__DIR__ . "/berry/utils.php"); // Include berry utils package
+
+
+```
+
 
 
 
