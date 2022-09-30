@@ -3,7 +3,7 @@ The **berry.mysql** package includes all necessary tools to read, write and upda
 * [MySQLCommand](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLCommand)
 * [MySQLDataReader](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLDataReader)
 
-## Fast MySQL Example
+## MySQL Example
 
 ### Insert Data Example
 ```php
