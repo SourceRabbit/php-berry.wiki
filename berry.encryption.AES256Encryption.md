@@ -1,5 +1,7 @@
 The AES256Encryption class provides methods to encrypt and decrypt Stings using the famous AES 256bit encryption algorithm.
 
+## Example
+
 ```php
 require_once(__DIR__ . "/berry/encryption.php"); // Include berry encryption package
 
