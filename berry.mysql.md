@@ -1,4 +1,5 @@
-The **berry.mysql** package includes all necessary tools to read, write and update data to a MySQL Server
+The **berry.mysql** package includes all necessary tools to read, write and update data to a MySQL Server.
+* [MySQLConnection](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.Connection)
 
 ## Establish a connection with MySQL
 The first thing you need to do to communicate with a MySQL server is to create a MySQLConnection.
