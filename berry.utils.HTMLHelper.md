@@ -1,3 +1,6 @@
+## HTMLHelper.GetHTMLTags
+Returns an array with HTML objects of the given tag type contained in the given html string.
+
 ```php
 require_once(__DIR__ . "/berry/utils.php"); // Include berry utils package
 
