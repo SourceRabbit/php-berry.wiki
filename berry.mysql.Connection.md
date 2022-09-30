@@ -1,4 +1,4 @@
-Berry's MySQLConnection
+Berry's MySQLConnection is the 
 
 ## MySQLConnection Class Methods
 | Method | Description | 
@@ -16,7 +16,6 @@ require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
 // Establish a connection with MySQL server
 $connection = new MySQLConnection('localhost', "database_name", "username", "password", 'utf8');
-
 $connection->Close(); // Closes the connection
 
 ```
