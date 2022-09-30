@@ -5,7 +5,7 @@ $htmlStringWithImages = '<span>Hello this is an image <img src="myImage1.png" al
 $htmlHelper = new HTMLHelper();
 
 // Get all <img> tags from $htmlStringWithImages string 
-$images = $htmlHelper->GetAllTagsFromHTMLString("img", $htmlStringWithImages);
+$images = $htmlHelper->GetHTMLTags("img", $htmlStringWithImages);
 
 print_r($images);
 ```
