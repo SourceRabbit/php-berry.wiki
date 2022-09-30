@@ -10,11 +10,13 @@ Berry's MySQLConnection
 The following simple examples will try to explain the use of Berry's MySQLConnection object
 
 ### Establish a MySQL Connection
+The following example explains how to establish a MySQLConnection
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
 // Establish a connection with MySQL server
 $connection = new MySQLConnection('localhost', "database_name", "username", "password", 'utf8');
-$connection->Close()
+
+$connection->Close(); // Closes the connection
 
 ```
