@@ -22,14 +22,3 @@ print "Affected rows: " . $affectedRows;
 
 $connection->Close();
 ```
-
-## Constructors
-| Constructor | Description | 
-| ------------- | ------------- |
-| MySQLConnection($serverIP, $database, $user, $password, $charset = "") |Initializes a new instance of the MySQLConnection |
-
-## Methods
-| Method| Description | 
-| ------------- | ------------- |
-| MySQLConnection.**EscapeString**(string $string)| Escapes special characters in a string for use in an SQL statement, * taking into account the current charset of the connection. |
-| MySQLConnection.**Close()**| Closes this MySQLConnection |
