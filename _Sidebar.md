@@ -1,3 +1,4 @@
+### [Home](https://github.com/SourceRabbit/php-berry/wiki)
 ### MySQL/MariaDB
 * [Introduction](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql)
 * [Configuration](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql#configuration)
