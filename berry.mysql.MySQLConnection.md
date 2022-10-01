@@ -1,10 +1,10 @@
-## Definition
-MySQLConnection class represents a connection to a MySQL Server database. 
+## Description
 ```php
  public function __construct($serverIP, $database, $user, $password, $charset = "")
 ```
+MySQLConnection class represents a connection to a MySQL Server database. 
 
-## Examples
+## Example
 
 The following example creates a [MySQLCommand](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLCommand) and a [MySQLConnection](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLConnection). The MySQLConnection is opened and set as the Connection for the MySQLCommand. The example then calls ExecuteQuery. To accomplish this, the ExecuteQuery is passed a MySQLConnection and a query string that is a Transact-SQL UPDATE  statement. The connection is closed using the $connection->Close();
 
