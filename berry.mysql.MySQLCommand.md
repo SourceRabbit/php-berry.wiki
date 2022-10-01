@@ -1,8 +1,8 @@
-MySQLCommand represents a Transact-SQL statement or stored procedure to execute against a MySQL Server database.
-
+## Description
 ```php
 public function __construct(MySQLConnection $mySQLConnection, String $query = "")
 ```
+MySQLCommand represents a Transact-SQL statement or stored procedure to execute against a MySQL Server database.
 
 ## Examples
 
