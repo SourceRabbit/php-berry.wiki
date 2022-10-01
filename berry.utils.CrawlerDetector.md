@@ -18,6 +18,6 @@ $crawlerName = $crawlerDetector->getCrawlerName();
 
 if ($crawlerName != "")
 {
-    print "Crawler Detected: " . $crawlerDetector;
+    print "Crawler Detected: " . $crawlerName;
 }
 ```
