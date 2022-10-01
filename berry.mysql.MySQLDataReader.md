@@ -1,7 +1,8 @@
-Provides a means of reading a forward-only stream of rows from a MySQL database.
+## Description
 ```php
  public function __construct($result = null)
 ```
+Provides a means of reading a forward-only stream of rows from a MySQL database.
 
 ## Examples
 
