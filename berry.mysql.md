@@ -16,10 +16,11 @@ require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 $connection = new MySQLConnection('localhost', "database_name", "username", "password", "utf8");
 ```
 
-
 # MySQL/MariaDB Example
 
 ## Insert Data Example
+The following example will bind parameters to a prepared statement and then will execute the query. A prepared statement or a parameterized statement is used to execute the same statement repeatedly with high efficiency and protect against SQL injections.
+
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
