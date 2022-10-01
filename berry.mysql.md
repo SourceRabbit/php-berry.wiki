@@ -1,3 +1,5 @@
+# Introduction
+
 Every modern web application interacts with a database. PHP-Berry makes interacting with **MySQL** and **MariaDB** databases extremely simple using raw SQL.
 
 The **berry.mysql** package includes all necessary tools to read, write and update data to a MySQL Server.
