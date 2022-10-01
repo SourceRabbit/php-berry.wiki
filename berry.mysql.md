@@ -50,7 +50,7 @@ require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 // Establish a connection with MySQL server
 $connection = new MySQLConnection('localhost', "database_name", "username", "password", "utf8");
 
-$sql = "SELECT `ID`,`FirstName`,`LastName`,`Salary` FROM `Employees` WHERE `Saralary`> ?";
+$sql = "SELECT `ID`,`FirstName`,`LastName`,`Salary` FROM `Employees` WHERE `Salary`> ?";
 $command = new MySQLCommand($connection, $sql);
 $command->Parameters->setDouble(1, 1000);
 $reader = $command->ExecuteReader();
