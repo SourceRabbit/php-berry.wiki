@@ -7,6 +7,16 @@ The **berry.mysql** package includes all necessary tools to read, write and upda
 * [MySQLCommand](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLCommand)
 * [MySQLDataReader](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLDataReader)
 
+# Configuration
+PHP-Berry does not need any special configuration to connect to a database. All you need to be able to exchange data with a database is to initialize a connection. The following example shows how you can initialize a MySQL/MariaDB connection
+```php
+require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
+
+// Establish a connection with MySQL server
+$connection = new MySQLConnection('localhost', "database_name", "username", "password", "utf8");
+```
+
+
 ## MySQL Example
 
 ### Insert Data Example
