@@ -1,6 +1,23 @@
 The AES128Encryption class provides methods to encrypt and decrypt Stings using the famous AES 128bit encyption algorithm.
 
-## Example
+## AES128Encryption::encrypt
+
+### Description
+```php
+static function encrypt(string $key, string $data): string
+```
+Encrypts a string using AES Cipher (CBC) with an 128 bit key
+
+## AES128Encryption::decrypt
+
+### Description
+```php
+static function decrypt(string $key, string $data): string
+```
+Decrypts string data using AES Cipher (CBC) with 128 bit key
+
+
+## AES128Encryption Example
 
 ```php
 require_once(__DIR__ . "/berry/encryption.php"); // Include berry encryption package
