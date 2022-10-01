@@ -35,7 +35,17 @@ Array
 ```
 
 ## HTMLHelper.URLFriendly
+
+### Description
+```php
+public function URLFriendly(string $string): string
+```
 Converts a string to a URL friendy format
+
+### Parameters
+* **$string** is the string to convert to URL friendly
+
+### Example
 
 ```php
 require_once(__DIR__ . "/berry/utils.php"); // Include berry utils package
@@ -48,7 +58,7 @@ $string = "PHP-Berry framework for PHP backend applications";
 // Convert $string to url friendly and print it
 print $htmlHelper->URLFriendly($string);
 ```
-The above code output is:
+The above example will output:
 ```
 php-berry-framework-for-php-backend-applications
 ```
