@@ -1,5 +1,14 @@
 ## HTMLHelper.GetHTMLTags
-Returns an array with HTML objects of the given tag type contained in the given html string.
+
+### Description
+```php
+public function GetHTMLTags(string $tag, string $html): array
+```
+This function returns an array with HTML objects of the given tag type contained in the given html string.
+
+### Parameters
+* **$tag** is the the tag to find
+* **$html** is the html string to search for tag objects
 
 ### Example
 The following example finds and prints all img tags within an html string.
@@ -16,7 +25,7 @@ $images = $htmlHelper->GetHTMLTags("img", $htmlString);
 print_r($images);
 ```
 
-The above code output is:
+The above example will output:
 ```
 Array
 (
