@@ -1,6 +1,6 @@
 # Introduction
 
-Every modern web application interacts with a database. PHP-Berry makes interacting with **MySQL** and **MariaDB** databases extremely simple using raw SQL.
+Every modern web application interacts with a database. PHP-Berry makes interacting with **MySQL** and **MariaDB** databases extremely simple using raw SQL and prepare statements. A [prepared statement or a parameterized statement](https://www.php.net/manual/en/mysqli.quickstart.prepared-statements.php) is used to execute the same statement repeatedly with high efficiency and protect against SQL injections.
 
 The **berry.mysql** package includes all necessary tools to read, write and update data to a MySQL Server.
 * [MySQLConnection](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql.MySQLConnection)
@@ -12,7 +12,7 @@ PHP-Berry does not need any special configuration to connect to a database. All 
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
-// Establish a connection with MySQL server
+// Establish a connection with MySQL/MariaDB server
 $connection = new MySQLConnection('localhost', "database_name", "username", "password", "utf8");
 ```
 
