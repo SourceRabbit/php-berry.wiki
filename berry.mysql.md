@@ -42,6 +42,8 @@ $connection->Close();
 ```
 
 ## Read Data Example
+The following example will use a prepared statement to read data from the database. A prepared statement or a parameterized statement is used to execute the same statement repeatedly with high efficiency and protect against SQL injections.
+
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
