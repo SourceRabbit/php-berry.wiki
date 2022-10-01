@@ -64,4 +64,6 @@ while ($reader->Read())
     echo $firstName . " " . $lastName . " salary is " . $salary;
 }
 $reader->Close();
+
+$connection->Close();
 ```
