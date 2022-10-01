@@ -17,7 +17,7 @@ $connection = new MySQLConnection('localhost', "database_name", "username", "pas
 ```
 
 
-## MySQL Example
+## MySQL/MariaDB Example
 
 ### Insert Data Example
 ```php
