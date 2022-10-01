@@ -17,9 +17,9 @@ $connection = new MySQLConnection('localhost', "database_name", "username", "pas
 ```
 
 
-## MySQL/MariaDB Example
+# MySQL/MariaDB Example
 
-### Insert Data Example
+## Insert Data Example
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
@@ -40,7 +40,7 @@ echo 'New employee inserted. Record ID is ' . $recordID . '<br>';
 $connection->Close();
 ```
 
-### Read Data Example
+## Read Data Example
 ```php
 require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 
