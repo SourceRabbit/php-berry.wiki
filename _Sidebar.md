@@ -3,6 +3,9 @@
 * [Configuration](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql#configuration)
 * [Examples](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql#read-data-example)
 
+# Encryption
+* [AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption)
+
 # HTML Helper
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
 * [URLFriendly](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelperurlfriendly)
