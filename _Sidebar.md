@@ -7,7 +7,7 @@
 
 # Encryption
 * [AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption)
-* *[Example: AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/Examples-for-MySQL-MariaDB-Prepared-Statements-&-Raw-SQL)
+* * [Example: AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/Examples-for-MySQL-MariaDB-Prepared-Statements-&-Raw-SQL)
 
 # HTML Helper
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
