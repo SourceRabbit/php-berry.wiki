@@ -6,7 +6,7 @@ The AES128Encryption class provides methods to encrypt and decrypt Stings using 
 ```php
 static function encrypt(string $key, string $data): string
 ```
-Encrypts a string using AES Cipher (CBC) with an 128 bit key
+Encrypts a string using AES Cipher (CBC) with an 16bytes key
 
 ## AES128Encryption::decrypt
 
@@ -14,7 +14,7 @@ Encrypts a string using AES Cipher (CBC) with an 128 bit key
 ```php
 static function decrypt(string $key, string $data): string
 ```
-Decrypts string data using AES Cipher (CBC) with 128 bit key
+Decrypts string data using AES Cipher (CBC) with 16bytes key
 
 
 ## AES128Encryption Example
@@ -22,7 +22,7 @@ Decrypts string data using AES Cipher (CBC) with 128 bit key
 ```php
 require_once(__DIR__ . "/berry/encryption.php"); // Include berry encryption package
 
-$encryptionKey = "%u#bmQjfhTws&(y%"; // 16-bit encryption key
+$encryptionKey = "%u#bmQjfhTws&(y%"; // 16-characters encryption key
 $stringToEncrypt = "Hello World!";
 
 print "Original String: " . $stringToEncrypt."<br>";
