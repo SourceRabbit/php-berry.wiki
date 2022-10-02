@@ -8,7 +8,7 @@ At SourceRabbit we use PHP-Berry for almost all of our web services written with
 
 Learning a new framework can be difficult.  To smooth your transition, we've attempted to create very clear, concise documentation for PHP-Berry. Here are some recommendations for what to read first:
 
-* [MySQL/MariaDB with Prepared Statements and Raw SQL](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql)
+* [MySQL/MariaDB with Prepared Statements and Raw SQL](https://github.com/SourceRabbit/php-berry/wiki/Examples-for-MySQL-MariaDB-Prepared-Statements-&-Raw-SQL)
 * [AES 128bit Encryption](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption)
 
 
