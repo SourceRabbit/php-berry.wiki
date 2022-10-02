@@ -17,8 +17,8 @@ $connection = new MySQLConnection('localhost', "database_name", "username", "pas
 ```
 
 # How to interact with MySQL/MariaDB
-## Raw SQL & Prepared Statements
-At this point PHP-Berry interacts with **MySQL** and **MariaDB** databases using raw SQL and prepare statements. Prepared statements should be used in cases where the need for performance is critical, as they are the fastest and safest way for a PHP application to communicate with a MySQL database.
+
+At this point PHP-Berry interacts with **MySQL** and **MariaDB** databases using **raw SQL and prepare statements**. Prepared statements should be used in cases where the need for performance is critical, as they are the fastest and safest way for a PHP application to communicate with a MySQL database.
 
 ### Examples
 * [Examples for MySQL MariaDB Prepared Statements & Raw SQL](https://github.com/SourceRabbit/php-berry/wiki/Examples-for-MySQL-MariaDB-Prepared-Statements-&-Raw-SQL)
