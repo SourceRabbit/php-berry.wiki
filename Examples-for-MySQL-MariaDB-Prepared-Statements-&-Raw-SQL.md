@@ -11,11 +11,11 @@ $connection = new MySQLConnection('localhost', "database_name", "username", "pas
 
 $sql = 'INSERT INTO `Employees` (`FirstName`,`LastName`,`Email`,`PhoneNumber`,`Salary`) VALUES (?,?,?,?,?)';
 $command = new MySQLCommand($connection, $sql);
-$command->Parameters->setString(1, "Nikos");
-$command->Parameters->setString(2, "Siatras");
+$command->Parameters->setString(1, "Elon");
+$command->Parameters->setString(2, "Musk");
 $command->Parameters->setString(3, "email@email.com");
-$command->Parameters->setInteger(4, 2100000000);
-$command->Parameters->setDouble(5, 1000);
+$command->Parameters->setInteger(4, 7797039519);
+$command->Parameters->setDouble(5, 2000);
 $command->ExecuteQuery();
 $recordID = $command->$command->getLastInsertID(); // This returns the Auto Increment ID
 echo 'New employee inserted. Record ID is ' . $recordID . '<br>';
