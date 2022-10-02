@@ -3,6 +3,7 @@
 * [Introduction](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql)
 * [Configuration](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql#configuration)
 * [How to interact with MySQL/MariaDB](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql#how-to-interact-with-mysqlmariadb)
+* * [Examples: Prepared Statements](https://github.com/SourceRabbit/php-berry/wiki/Examples-for-MySQL-MariaDB-Prepared-Statements-&-Raw-SQL)
 
 # Encryption
 * [AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption)
