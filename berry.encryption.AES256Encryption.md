@@ -6,7 +6,7 @@ The AES256Encryption class provides methods to encrypt and decrypt Stings using 
 ```php
 static function encrypt(string $key, string $data): string
 ```
-Encrypts a string using AES Cipher (CBC) with an 32bit key
+Encrypts a string using AES Cipher (CBC) with an 32bytes key
 
 ## AES256Encryption::decrypt
 
@@ -14,7 +14,7 @@ Encrypts a string using AES Cipher (CBC) with an 32bit key
 ```php
 static function decrypt(string $key, string $data): string
 ```
-Decrypts string data using AES Cipher (CBC) with 32bit key
+Decrypts string data using AES Cipher (CBC) with 32bytes key
 
 
 ## AES256EncryptionExample
