@@ -9,10 +9,10 @@ The Mailer class provides methods to easy send html content emails with specifie
  public function SendEmail(string $htmlContent, string $subject, string $senderAddress, string $senderName, string $recepientEmail): bool
 ```
 ### Parameters
-* string **$htmlContent** is the content of the email to send.
-* string **$subject** is the subject of the email to send.
-* string **$senderAddress** is the sender's email address.
-* string **$senderName** is the sender's name.
+* string **$htmlContent** is the content of the email to send
+* string **$subject** is the subject of the email to send
+* string **$senderAddress** is the sender's email address
+* string **$senderName** is the sender's name
 * string **$recepientEmail** is the recipient's email address
 
 ### Example
