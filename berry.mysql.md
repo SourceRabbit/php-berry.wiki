@@ -16,6 +16,11 @@ require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
 $connection = new MySQLConnection('localhost', "database_name", "username", "password", "utf8");
 ```
 
+# How to interact with MySQL/MariaDB
+## Raw SQL & Prepared Statements
+At this point PHP-Berry interacts with **MySQL** and **MariaDB** databases using raw SQL and prepare statements. Prepared statements should be used in cases where the need for performance is critical, as they are the fastest and safest way for a PHP application to communicate with a MySQL database.
+
+
 # MySQL/MariaDB with Prepared Statements and Raw SQL
 
 ## Insert Data Example
