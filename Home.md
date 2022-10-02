@@ -1,4 +1,3 @@
-# Introduction
 <p align="center">
 <a href="https://www.sourcerabbit.com"><img src="https://github.com/SourceRabbit/php-berry/blob/main/images/Banner.png" alt="SourceRabbit.com"></a>
 </p>
