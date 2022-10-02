@@ -9,6 +9,8 @@
 ### Encryption
 * [AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption)
 * * [Example: AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption#aes128encryption-example)
+* [AES 256bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES256Encryption)
+* * [Example: AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES256Encryption#aes256encryptionexample)
 
 ### HTML Helper
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
