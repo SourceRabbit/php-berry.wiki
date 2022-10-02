@@ -17,7 +17,7 @@ static function decrypt(string $key, string $data): string
 Decrypts string data using AES Cipher (CBC) with 32bytes key
 
 
-## AES 256 Encryption Example
+## AES256Encryption Example
 
 ```php
 require_once(__DIR__ . "/berry/encryption.php"); // Include berry encryption package
