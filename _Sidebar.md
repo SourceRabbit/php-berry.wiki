@@ -1,17 +1,18 @@
 ### [Home](https://github.com/SourceRabbit/php-berry/wiki)
+
 ### MySQL/MariaDB
 * [Introduction](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql)
 * [Configuration](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql#configuration)
 * [How to interact with MySQL/MariaDB](https://github.com/SourceRabbit/php-berry/wiki/berry.mysql#how-to-interact-with-mysqlmariadb)
 * * [Examples: Prepared Statements](https://github.com/SourceRabbit/php-berry/wiki/Examples-for-MySQL-MariaDB-Prepared-Statements-&-Raw-SQL)
 
-# Encryption
+### Encryption
 * [AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption)
 * * [Example: AES 128bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption#aes128encryption-example)
 
-# HTML Helper
+### HTML Helper
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
 * [URLFriendly](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelperurlfriendly)
 
-# Other Tools
+### Other Tools
 * [CrawlerDetector](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.CrawlerDetector)
