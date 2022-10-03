@@ -12,6 +12,9 @@
 * [AES 256bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES256Encryption)
 * * [Example: AES 256bit](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES256Encryption#aes256encryption-example)
 
+### EMail
+* [EMail](https://github.com/SourceRabbit/php-berry/wiki/berry.email.EMail)
+
 ### HTML Helper
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
 * [URLFriendly](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelperurlfriendly)
