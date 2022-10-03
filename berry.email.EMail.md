@@ -1,3 +1,10 @@
+# Description
+```php
+ public function __construct(string $charset = "UTF-8")
+```
+EMail class represents a simple e-mail message.
+
+# Example
 ```php
 require_once(__DIR__ . "/berry/email.php"); // Include berry email package
 
