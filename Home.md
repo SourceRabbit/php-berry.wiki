@@ -10,7 +10,7 @@ PHP-Berry is released under [MIT License](https://github.com/SourceRabbit/php-be
 Learning a new framework can be difficult.  To smooth your transition, we've attempted to create very clear, concise documentation for PHP-Berry. Here are some recommendations for what to read first:
 
 * [MySQL/MariaDB with Prepared Statements and Raw SQL](https://github.com/SourceRabbit/php-berry/wiki/Examples-for-MySQL-MariaDB-Prepared-Statements-&-Raw-SQL)
-* [AES 128bit Encryption](https://github.com/SourceRabbit/php-berry/wiki/berry.encryption.AES128Encryption)
+* [EMail](https://github.com/SourceRabbit/php-berry/wiki/berry.email.EMail)
 
 
 
