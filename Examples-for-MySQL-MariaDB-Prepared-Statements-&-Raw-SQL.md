@@ -17,7 +17,7 @@ $command->Parameters->setString(3, "email@email.com");
 $command->Parameters->setInteger(4, 7797039519);
 $command->Parameters->setDouble(5, 2000);
 $command->ExecuteQuery();
-$recordID = $command->$command->getLastInsertID(); // This returns the Auto Increment ID
+$recordID = $command->getLastInsertID(); // This returns the Auto Increment ID
 echo 'New employee inserted. Record ID is ' . $recordID . '<br>';
 
 $connection->Close();
