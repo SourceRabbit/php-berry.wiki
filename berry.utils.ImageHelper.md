@@ -18,7 +18,7 @@ The following example converts a .png file to .webp
 require_once(__DIR__ . "/berry/utils.php"); // Include berry utils package
 
 $imageHelper = new ImageHelper();
-$originalImagePath = "myPhoto.png"
+$originalImagePath = "myPhoto.png";
 $newWebPPath = $imageHelper->ConvertImageToWebP($originalImagePath,80,false);
 
 print $newWebPPath;
