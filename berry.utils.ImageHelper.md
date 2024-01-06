@@ -19,6 +19,8 @@ require_once(__DIR__ . "/berry/utils.php"); // Include berry utils package
 
 $imageHelper = new ImageHelper();
 $originalImagePath = "myPhoto.png"
-$imageHelper->ConvertImageToWebP($imageHelper,80,false);
+$newWebPPath = $imageHelper->ConvertImageToWebP($originalImagePath,80,false);
+
+print $newWebPPath;
 ```
 
