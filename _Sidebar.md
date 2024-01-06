@@ -19,5 +19,8 @@
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
 * [URLFriendly](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelperurlfriendly)
 
+### Image Helper
+* [ConvertImageToWebP](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.ImageHelper#imagehelperconvertimagetowebp)
+
 ### Other Tools
 * [CrawlerDetector](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.CrawlerDetector)
