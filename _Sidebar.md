@@ -14,6 +14,7 @@
 
 ### EMail
 * [EMail](https://github.com/SourceRabbit/php-berry/wiki/berry.email.EMail)
+* [SMTPEmail](https://github.com/SourceRabbit/php-berry/wiki/berry.email.SMTPEMail)
 
 ### HTML Helper
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
