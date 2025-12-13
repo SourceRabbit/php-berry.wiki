@@ -19,7 +19,7 @@
 ### HTML Helper
 * [GetHTMLTags](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpergethtmltags)
 * [URLFriendly](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelperurlfriendly)
-* [MakeHTMLSafe](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper/_edit#htmlhelpermakehtmlsafe)
+* [MakeHTMLSafe](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.HTMLHelper#htmlhelpermakehtmlsafe)
 
 ### Image Helper
 * [ConvertImageToWebP](https://github.com/SourceRabbit/php-berry/wiki/berry.utils.ImageHelper#imagehelperconvertimagetowebp)
