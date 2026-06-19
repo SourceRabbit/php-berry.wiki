@@ -49,3 +49,67 @@ $reader->Close();
 
 $connection->Close();
 ```
+
+## Transaction Example
+
+The following example uses a transaction to execute two prepared statements. If both statements execute successfully, the transaction is committed. If an error occurs, all changes are rolled back.
+
+```php
+require_once(__DIR__ . "/berry/mysql.php"); // Include php-berry mysql package
+
+// Establish a connection with MySQL server
+$connection = new MySQLConnection(
+    "localhost",
+    "database_name",
+    "username",
+    "password",
+    "utf8"
+);
+
+try
+{
+    // Start transaction
+    $connection->getLink()->begin_transaction();
+
+    // Insert a new employee
+    $sql = "INSERT INTO `Employees`
+            (`FirstName`, `LastName`, `Email`, `Salary`)
+            VALUES (?, ?, ?, ?)";
+
+    $command = new MySQLCommand($connection, $sql);
+    $command->Parameters->setString(1, "Elon");
+    $command->Parameters->setString(2, "Musk");
+    $command->Parameters->setString(3, "elon@example.com");
+    $command->Parameters->setDouble(4, 2000);
+    $command->ExecuteQuery();
+
+    // Get the Auto Increment ID of the new employee
+    $employeeID = $command->getLastInsertID();
+
+    // Insert a related employee log
+    $sql = "INSERT INTO `EmployeeLogs`
+            (`EmployeeID`, `Description`)
+            VALUES (?, ?)";
+
+    $command = new MySQLCommand($connection, $sql);
+    $command->Parameters->setInteger(1, $employeeID);
+    $command->Parameters->setString(2, "Employee created");
+    $command->ExecuteQuery();
+
+    // Commit all changes
+    $connection->getLink()->commit();
+
+    echo "Transaction completed successfully.";
+}
+catch (Throwable $exception)
+{
+    // Roll back all changes if an error occurs
+    $connection->getLink()->rollback();
+
+    echo "Transaction failed: " . $exception->getMessage();
+}
+finally
+{
+    // Close the database connection
+    $connection->Close();
+}
